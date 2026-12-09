@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_panzoom_plugin",
-  "package": "mkdocs-panzoom-plugin",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_panzoom_plugin — مكتبة mkdocs_panzoom_plugin للغة APL للغة APL",
-  "description": "مكتبة mkdocs_panzoom_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_panzoom_plugin.",
-  "entry": "mkdocs_panzoom_plugin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-panzoom-plugin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_panzoom_plugin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_panzoom_plugin"
+ "name": "mkdocs_panzoom_plugin",
+ "package": "mkdocs-panzoom-plugin",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_panzoom_plugin للغة APL",
+ "description": "مكتبة mkdocs_panzoom_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_panzoom_plugin.",
+ "entry": "mkdocs_panzoom_plugin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-panzoom-plugin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_panzoom_plugin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_panzoom_plugin"
 }
